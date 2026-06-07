@@ -37,4 +37,6 @@ def main():
                 display_product()
             case '3':
                 functool()
+            case '4':
+                break
 main()
